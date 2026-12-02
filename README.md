@@ -4,17 +4,23 @@
 
 <br />
 
-<a href="https://linusware.cc"><img src="https://img.shields.io/badge/linusware.cc-000000?style=for-the-badge&logo=robloxstudio&logoColor=white&labelColor=000000" alt="linusware.cc" /></a>
+<img src="assets/1.png" height="140" alt="" />
+<img src="assets/2.png" height="140" alt="" />
+<img src="assets/3.png" height="140" alt="" />
+<img src="assets/4.webp" height="140" alt="" />
+<img src="assets/5.png" height="140" alt="" />
+
+<br />
+<br />
+
+<a href="https://linusware.org"><img src="https://img.shields.io/badge/linusware.org-000000?style=for-the-badge&logo=robloxstudio&logoColor=white&labelColor=000000" alt="linusware.org" /></a>
 <a href="https://discord.gg/linusware"><img src="https://img.shields.io/badge/discord.gg%2Flinusware-000000?style=for-the-badge&logo=discord&logoColor=white&labelColor=000000" alt="discord" /></a>
-
-<br />
-
-<a href="https://weao.wtf"><img src="https://img.shields.io/badge/weao.wtf-000000?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=000000" alt="weao.wtf" /></a>
-<a href="https://jewguard.xyz"><img src="https://img.shields.io/badge/jewguard.xyz-000000?style=for-the-badge&logo=shieldsdotio&logoColor=white&labelColor=000000" alt="jewguard.xyz" /></a>
+<a href="https://weao.xyz"><img src="https://img.shields.io/badge/weao.xyz-000000?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=000000" alt="weao.xyz" /></a>
 
 <br />
 <br />
 
+<a href="https://github.com/Ring0lw/dbh-wh"><img src="https://img.shields.io/badge/dbh--wh-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="dbh-wh" /></a>
 <a href="https://github.com/Ring0lw/mac-offsets-roblox"><img src="https://img.shields.io/badge/mac--offsets--roblox-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="mac-offsets-roblox" /></a>
 
 <br />
