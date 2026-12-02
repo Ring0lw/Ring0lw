@@ -20,8 +20,8 @@
 <br />
 <br />
 
-<a href="https://github.com/Ring0lw/dbh-wh"><img src="https://img.shields.io/badge/dbh--wh-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="dbh-wh" /></a>
-<a href="https://github.com/Ring0lw/mac-offsets-roblox"><img src="https://img.shields.io/badge/mac--offsets--roblox-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="mac-offsets-roblox" /></a>
+<a href="https://github.com/Ring0lw/madwine"><img src="https://img.shields.io/badge/madwine-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="madwine" /></a>
+<a href="https://github.com/Ring0lw/lwlauncher"><img src="https://img.shields.io/badge/lwlauncher-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="lwlauncher" /></a>
 
 <br />
 <br />
